@@ -41,3 +41,17 @@ pip install -r requirements.txt
 ```
 
 Create a `.env` file:
+
+```dotenv
+GROQ_API_KEY=your_groq_api_key
+```
+
+The key is required for the AI Stock Assistant. You can use the other dashboard pages without it.
+
+Start the dashboard from the repository root:
+
+```bash
+python -m streamlit run app.py
+```
+
+Open [http://localhost:8501](http://localhost:8501).
